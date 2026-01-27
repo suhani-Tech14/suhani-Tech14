@@ -1,16 +1,17 @@
-## Hi there 👋
+Hey there! 👋  
+I’m Suhani, an aspiring DevOps engineer .
 
-<!--
-**suhani-Tech14/suhani-Tech14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building, automating, and improving systems that make software reliable and scalable.
 
-Here are some ideas to get you started:
+If I learn a new tool or concept, chances are I’ll test it, break it, and document it here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main focus is DevOps fundamentals — cloud, containers, CI/CD, and automation.  
+I mostly work with AWS, Docker, Kubernetes, GitHub Actions, Bash, and Python.
+
+I use GitHub to track my learning, experiments, and hands-on projects.
+
+I’ve built multiple public repositories covering DevOps tools, scripting, and system concepts — and I’m continuously adding more.
+
+If you’re interested in cloud, DevOps, or automation, feel free to explore my work or connect with me.
+
+
